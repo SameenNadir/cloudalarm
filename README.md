@@ -36,7 +36,7 @@ Requires Node.js and the Terraform CLI installed.
 
 ## Planned
 - Uploading Terraform plan files for hosted scanning
-- Stripe billing
+- Stripe billing.
 
 ## Status
 In active development.
